@@ -1,0 +1,43 @@
+Customer Churn Analysis - Hypothesis Test Results
+============================================================
+
+Welch t-test - Tenure
+Statistic: -34.534902
+p-value: 8.98233e-130
+Conclusion at alpha=0.05: Significant
+
+Welch t-test - MonthlyCharges
+Statistic: 2.646439
+p-value: 0.0100792
+Conclusion at alpha=0.05: Significant
+
+Welch t-test - TotalCharges
+Statistic: 0.094538
+p-value: 0.924973
+Conclusion at alpha=0.05: Not significant
+
+Chi-square - Contract
+Statistic: 27.715301
+p-value: 9.58735e-07
+Conclusion at alpha=0.05: Significant
+
+Chi-square - PaymentMethod
+Statistic: 3.869522
+p-value: 0.144459
+Conclusion at alpha=0.05: Not significant
+
+Chi-square - PaperlessBilling
+Statistic: 0.046515
+p-value: 0.829242
+Conclusion at alpha=0.05: Not significant
+
+Chi-square - SeniorCitizen
+Statistic: 0.067473
+p-value: 0.795053
+Conclusion at alpha=0.05: Not significant
+
+One-way ANOVA - MonthlyCharges by Contract
+Statistic: 0.031274
+p-value: 0.969212
+Conclusion at alpha=0.05: Not significant
+

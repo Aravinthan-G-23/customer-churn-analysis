@@ -1,0 +1,81 @@
+{
+  "rows": 500,
+  "columns": 9,
+  "churn_rate": 0.106,
+  "metrics": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.93,
+      "Precision": 0.6111111111111112,
+      "Recall": 1.0,
+      "F1": 0.7586206896551724,
+      "ROC_AUC": 0.9816138917262514
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.95,
+      "Precision": 1.0,
+      "Recall": 0.5454545454545454,
+      "F1": 0.7058823529411765,
+      "ROC_AUC": 1.0
+    }
+  ],
+  "tests": [
+    {
+      "Test": "Welch t-test",
+      "Variable": "Tenure",
+      "Statistic": -34.53490213270181,
+      "p_value": 8.982326405691589e-130,
+      "Conclusion": "Significant"
+    },
+    {
+      "Test": "Welch t-test",
+      "Variable": "MonthlyCharges",
+      "Statistic": 2.646439327283195,
+      "p_value": 0.010079197699533072,
+      "Conclusion": "Significant"
+    },
+    {
+      "Test": "Welch t-test",
+      "Variable": "TotalCharges",
+      "Statistic": 0.09453830507131283,
+      "p_value": 0.9249730721139849,
+      "Conclusion": "Not significant"
+    },
+    {
+      "Test": "Chi-square",
+      "Variable": "Contract",
+      "Statistic": 27.715301368568205,
+      "p_value": 9.587354270923881e-07,
+      "Conclusion": "Significant"
+    },
+    {
+      "Test": "Chi-square",
+      "Variable": "PaymentMethod",
+      "Statistic": 3.86952225357356,
+      "p_value": 0.1444587720334851,
+      "Conclusion": "Not significant"
+    },
+    {
+      "Test": "Chi-square",
+      "Variable": "PaperlessBilling",
+      "Statistic": 0.04651521513224306,
+      "p_value": 0.8292419761338439,
+      "Conclusion": "Not significant"
+    },
+    {
+      "Test": "Chi-square",
+      "Variable": "SeniorCitizen",
+      "Statistic": 0.06747277767765025,
+      "p_value": 0.795052589763478,
+      "Conclusion": "Not significant"
+    },
+    {
+      "Test": "One-way ANOVA",
+      "Variable": "MonthlyCharges by Contract",
+      "Statistic": 0.031273512548331085,
+      "p_value": 0.9692123527253533,
+      "Conclusion": "Not significant"
+    }
+  ]
+}
